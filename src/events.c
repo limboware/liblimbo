@@ -10,21 +10,11 @@ static size_t find_listeners(event_manager_t* em, const char *key)
     return (size_t)-1;
 }
 
-static size_t find_listener(event_listeners_t* el, const event_listener_fn lis)
-{
-    for (size_t i = 0; i < el->len; i++) {
-        if (el->container[i] == lis) 
-            return i;
-    }
-
-    return (size_t)-1;
-}
-
 static event_manager_t *g_events;
 
 event_manager_t *events(void) {
     if(!g_events)
-        g_events = event_manager_new();
+        g_events = events_new();
 
     return g_events;
 }

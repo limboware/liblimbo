@@ -22,9 +22,9 @@ void             events_destroy(event_manager_t *em);
 void             events_publish(event_manager_t *em,const char *name, void *data);
 void             events_publish_async(event_manager_t *em, const char *name, void *data, size_t size);
 void             events_flush(event_manager_t *em);
-size_t           events_pending_count(event_manager_t *em);
-uint64_t         events_subscribe(event_manager_t *em, const char *key, event_listener_fn fn);
-void             events_unsubscribe(event_manager_t *em, uint64_t id);
+// size_t           events_pending_count(event_manager_t *em);
+void             events_subscribe(event_manager_t *em, const char *key, event_listener_fn fn);
+void             events_unsubscribe(event_manager_t *em, const char *key, event_listener_fn fn);
 
 #ifdef __cplusplus
 }
