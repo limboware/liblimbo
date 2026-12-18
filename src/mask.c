@@ -49,7 +49,7 @@ int mask_empty(mask_t* x) {
 }
 
 int mask_format(mask_t* x, char* buff, size_t size) {
-    return snprintf(buff, size, "%llu %llu %llu %llu %llu %llu %llu %llu",
+    return snprintf(buff, size, "%lu %lu %lu %lu %lu %lu %lu %lu",
         mask_get64(x, 0),
         mask_get64(x, 4),
         mask_get64(x, 8),
@@ -57,7 +57,6 @@ int mask_format(mask_t* x, char* buff, size_t size) {
         mask_get64(x, 16),
         mask_get64(x, 20),
         mask_get64(x, 24),
-        mask_get64(x, 28),
-        mask_get64(x, 32)
+        mask_get64(x, 28)
     );
 }
