@@ -3,9 +3,12 @@
 
 #include <limbo/events.h>
 
+#include <stdlib.h>
+#include <stdio.h>
+#include <string.h>
 #include <pthread.h>
 
-typedef struct {
+typedef struct event_listeners {
     char key[32];
 
     event_listener_fn* container;
@@ -13,7 +16,7 @@ typedef struct {
     size_t             cap;
 } event_listeners_t;
 
-typedef struct {
+typedef struct event {
     char  name[32];
     void* data;
     size_t size;

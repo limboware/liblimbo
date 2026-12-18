@@ -15,10 +15,10 @@ typedef void (*event_listener_fn)(const char *name, void *data);
 typedef struct event_manager event_manager_t;
 
 event_manager_t* events(void);
-event_manager_t* event_manager_new(void);
-void             event_manager_free(event_manager_t *em);
-errno_code_t     event_manager_init(event_manager_t *em);
-void             event_manager_destroy(event_manager_t *em);
+event_manager_t* events_new(void);
+void             events_free(event_manager_t *em);
+errno_code_t     events_init(event_manager_t *em);
+void             events_destroy(event_manager_t *em);
 void             events_publish(event_manager_t *em,const char *name, void *data);
 void             events_publish_async(event_manager_t *em, const char *name, void *data, size_t size);
 void             events_flush(event_manager_t *em);
