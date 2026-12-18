@@ -21,11 +21,11 @@ void mask_set(mask_t* x, compotype_t v) {
 }
 
 void mask_remove(mask_t* x, compotype_t v) {
-    x[mask_bucket(v)] &= ~(1 <((mask_t)1) << mask_offset(v));
+    x[mask_bucket(v)] &= ~(((mask_t)1) << mask_offset(v));
 }
 
 int mask_contains(mask_t* x, compotype_t v) {
-    return (x[mask_bucket(v)] & (mask_t)(1 << mask_offset(v))) != 0;
+    return (x[mask_bucket(v)] & (((mask_t)1) << mask_offset(v))) != 0;
 }
 
 void mask_reset(mask_t* x) {
