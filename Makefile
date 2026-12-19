@@ -31,6 +31,9 @@ LIB_SRCS := \
 	$(SRC_DIR)/mask.c \
 	$(SRC_DIR)/entities.c \
 	$(SRC_DIR)/entity.c \
+	$(SRC_DIR)/component.c \
+	$(SRC_DIR)/compotypes.c \
+	$(SRC_DIR)/components.c \
 
 LIB_OBJS := $(LIB_SRCS:$(SRC_DIR)/%.c=$(BUILD_DIR)/%.o)
 LIB_DEPS := $(LIB_OBJS:.o=.d)
@@ -42,6 +45,9 @@ INSTALL_HDRS := \
 	$(INC_DIR)/limbo/mask.h \
 	$(INC_DIR)/limbo/entity.h \
 	$(INC_DIR)/limbo/entities.h \
+	$(INC_DIR)/limbo/component.h \
+	$(INC_DIR)/limbo/compotypes.h \
+	$(INC_DIR)/limbo/components.h \
 
 STATIC_LIB := $(DIST_DIR)/lib$(LIBNAME).a
 
